@@ -1,30 +1,19 @@
 # Xuanheng Technology
 
-Open-source software for local coding-agent workflows and quantitative research infrastructure.
+We build open-source tools for local coding-agent workflows and quantitative research infrastructure. Use each tool from the terminal with any model provider, or combine them to review changes, coordinate worktrees and publish verified commits.
 
 ## Open-source tools
 
-### [Snapshot Runner](https://github.com/xuanheng-tech/snapshot-runner)
+| Tool | When to use it | Install from PyPI |
+| --- | --- | --- |
+| [Snapshot Runner](https://github.com/xuanheng-tech/snapshot-runner) | Give a reviewer deterministic, read-only evidence of a Git diff, branch history or an existing test log. | `pip install snapshot-runner` |
+| [Worktree Controller](https://github.com/xuanheng-tech/worktree-controller) | Give concurrent tasks their own Git worktrees, enforce resource budgets and writer leases, and track each handoff through release. | `pip install worktree-controller` |
+| [Git Finalizer](https://github.com/xuanheng-tech/git-finalizer) | Commit only the paths you name with `git-finalize`. When publishing, it checks that the push is non-force and verifies the remote commit afterwards. | `pip install git-finalizer` |
+| [Agent Toolchain](https://github.com/xuanheng-tech/agent-toolchain) | Check tool compatibility, sync agent Skills, manage task-owned temporary directories and coordinate governed delivery. | `pip install coding-agent-toolchain` |
 
-Deterministic, read-only Git evidence for coding agents and automation. Collects repository state, changes, branch history, or an existing test log into local artifacts. It does not modify the inspected repository, run tests, call a model, commit, or push.
+## Maintenance freeze
 
-```bash
-python3.12 -m pip install snapshot-runner
-snapshot-runner --help
-```
-
-See the repository README for the current stable release and pinned install command.
-
-### [Context Loader](https://github.com/xuanheng-tech/context-loader)
-
-Deterministic, bounded local Git context for one working tree, as Markdown or JSON. Reads repository state and a fixed set of root files without fetching, executing repository code, network access, or writes to the target repository.
-
-```bash
-pip install context-loader
-project-context --repo /path/to/repo
-```
-
-See the repository README for the current stable release and pinned install command.
+[Context Loader](https://github.com/xuanheng-tech/context-loader) is frozen. Its [last release](https://github.com/xuanheng-tech/context-loader/releases/latest) remains available for existing workflows.
 
 ## Connect
 
